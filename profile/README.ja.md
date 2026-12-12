@@ -1,6 +1,12 @@
-[English](https://github.com/Atra-Works) | **日本語**
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Atra-Works/.github/main/profile/assets/atra-dark.png">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Atra-Works/.github/main/profile/assets/atra-light.png">
+    <img alt="Atra" src="https://raw.githubusercontent.com/Atra-Works/.github/main/profile/assets/atra-light.png" width="400">
+  </picture>
+</p>
 
-# Atra
+[English](https://github.com/Atra-Works) | **日本語**
 
 人と機械の意思決定にかかるコストを削減するシステムを開発しています。
 

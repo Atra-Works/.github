@@ -1,6 +1,12 @@
-**English** | [日本語](https://github.com/Atra-Works/.github/blob/main/profile/README.ja.md)
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Atra-Works/.github/main/profile/assets/atra-dark.png">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Atra-Works/.github/main/profile/assets/atra-light.png">
+    <img alt="Atra" src="https://raw.githubusercontent.com/Atra-Works/.github/main/profile/assets/atra-light.png" width="400">
+  </picture>
+</p>
 
-# Atra
+**English** | [日本語](https://github.com/Atra-Works/.github/blob/main/profile/README.ja.md)
 
 Building systems that reduce the cost of human and machine decision-making.
 
