@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <strong>人と機械の意思決定にかかるコストを削減するシステムを開発しています。</strong>
+  <strong>人とLLMの意思決定にかかるコストを削減・高速化するシステムを研究・開発しています。</strong>
 </p>
 
 <p align="center">
@@ -26,9 +26,9 @@ AIの信頼性と効率を高め、実務で活用するためのソフトウェ
 
 ## Product
 
-**Atra WorkUnit OS**
+**Atra**
 
-組織内に分散した情報から、対応すべき仕事を構成するシステムです。
+slack,notion,githubといった組織内に分散した情報から、対応すべき仕事を構成し、AI Agentsとコラボレーションするシステムです。
 
 ## Research
 
