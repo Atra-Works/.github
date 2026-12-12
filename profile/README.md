@@ -6,9 +6,21 @@
   </picture>
 </p>
 
-**English** | [日本語](https://github.com/Atra-Works/.github/blob/main/profile/README.ja.md)
+<p align="center">
+  <strong>Building systems that reduce the cost of human and machine decision-making.</strong>
+</p>
 
-Building systems that reduce the cost of human and machine decision-making.
+<p align="center">
+  <a href="https://huggingface.co/Atra-LLMlab"><img src="https://huggingface.co/front/assets/huggingface_logo-noborder.svg" alt="Hugging Face" width="24" height="24"> Hugging Face</a>
+  &nbsp;|&nbsp;
+  <a href="https://github.com/Atra-Works/atra-release/releases">Releases</a>
+</p>
+
+<p align="center">
+  <strong>English</strong> | <a href="https://github.com/Atra-Works/.github/blob/main/profile/README.ja.md">日本語</a>
+</p>
+
+---
 
 We develop software and research language models and inference systems to make AI more reliable, efficient, and practical.
 
@@ -25,4 +37,3 @@ A system that transforms fragmented organizational information into actionable w
 | [Atra LLM Lab](https://github.com/Atra-Works/Atra-llmLab) | Language models, structured decision-making, and model efficiency. |
 | [LLM GPU Tuning](https://github.com/Atra-Works/llm-gpu-tuning) | GPU kernels, inference optimization, and performance measurement. |
 
-[Hugging Face](https://huggingface.co/Atra-LLMlab) · [Releases](https://github.com/Atra-Works/atra-release/releases)
