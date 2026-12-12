@@ -6,9 +6,21 @@
   </picture>
 </p>
 
-[English](https://github.com/Atra-Works) | **日本語**
+<p align="center">
+  <strong>人と機械の意思決定にかかるコストを削減するシステムを開発しています。</strong>
+</p>
 
-人と機械の意思決定にかかるコストを削減するシステムを開発しています。
+<p align="center">
+  <a href="https://huggingface.co/Atra-LLMlab"><img src="https://huggingface.co/front/assets/huggingface_logo-noborder.svg" alt="Hugging Face" width="24" height="24"> Hugging Face</a>
+  &nbsp;|&nbsp;
+  <a href="https://github.com/Atra-Works/atra-release/releases">リリース</a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/Atra-Works">English</a> | <strong>日本語</strong>
+</p>
+
+---
 
 AIの信頼性と効率を高め、実務で活用するためのソフトウェア、言語モデル、推論基盤の研究開発に取り組んでいます。
 
@@ -25,4 +37,3 @@ AIの信頼性と効率を高め、実務で活用するためのソフトウェ
 | [Atra LLM Lab](https://github.com/Atra-Works/Atra-llmLab) | 言語モデル、構造化された意思決定、計算効率 |
 | [LLM GPU Tuning](https://github.com/Atra-Works/llm-gpu-tuning) | GPUカーネル、推論最適化、性能測定 |
 
-[Hugging Face](https://huggingface.co/Atra-LLMlab) · [Releases](https://github.com/Atra-Works/atra-release/releases)
