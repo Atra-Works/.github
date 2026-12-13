@@ -1,9 +1,9 @@
 <p align="center">
-  <picture>
+  <a href="https://github.com/Atra-Works/Atra"><picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Atra-Works/.github/main/profile/assets/atra-dark.png">
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Atra-Works/.github/main/profile/assets/atra-light.png">
     <img alt="Atra" src="https://raw.githubusercontent.com/Atra-Works/.github/main/profile/assets/atra-light.png" width="400">
-  </picture>
+  </picture></a>
 </p>
 
 <p align="center">
@@ -26,7 +26,7 @@ We develop software and research language models and inference systems to make A
 
 ## Product
 
-**Atra** — scattered work signals, gathered into one "Work".
+**[Atra](https://github.com/Atra-Works/Atra)** — scattered work signals, gathered into one "Work".
 
 Atra collects messages and changes scattered across Slack, Gmail, Google Calendar, GitHub and more, groups related signals into a single "Work", and lets you continue that work with AI agents such as Claude Code. The final call is always yours.
 
@@ -37,11 +37,6 @@ Atra collects messages and changes scattered across Slack, Gmail, Google Calenda
 - **Projects** — run Claude Code / Codex per project in their CLI, with a Markdown session note beside it (macOS).
 - **Board / List / Calendar** — see every Work by status, as a list, or over time.
 - **Inbox** — Atra suggests whether a new signal updates a Work, starts one, or conflicts; you decide.
-
-### Download
-
-Atra is available from the release repository: **[Atra-Works/Atra](https://github.com/Atra-Works/Atra)**.
-
 
 ## Research
 

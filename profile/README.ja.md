@@ -1,9 +1,9 @@
 <p align="center">
-  <picture>
+  <a href="https://github.com/Atra-Works/Atra"><picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Atra-Works/.github/main/profile/assets/atra-dark.png">
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Atra-Works/.github/main/profile/assets/atra-light.png">
     <img alt="Atra" src="https://raw.githubusercontent.com/Atra-Works/.github/main/profile/assets/atra-light.png" width="400">
-  </picture>
+  </picture></a>
 </p>
 
 <p align="center">
@@ -26,7 +26,7 @@ AIの信頼性と効率を高め、実務で活用するためのソフトウェ
 
 ## Product
 
-**Atra** — 散らばった仕事のシグナルを、ひとつの「Work」に。
+**[Atra](https://github.com/Atra-Works/Atra)** — 散らばった仕事のシグナルを、ひとつの「Work」に。
 
 Slack・Gmail・Google カレンダー・GitHub などに散らばった連絡や変更を集め、関係するシグナルを「Work」単位にまとめます。まとめた仕事は Claude Code などの AI Agents と一緒に進められます。最終判断は、いつもあなたが行います。
 
@@ -37,11 +37,6 @@ Slack・Gmail・Google カレンダー・GitHub などに散らばった連絡�
 - **Projects** — プロジェクトごとに Claude Code / Codex を CLI のまま起動し、横の Markdown ノートに方針を残せます（macOS）。
 - **Board / List / Calendar** — Work をステータス別・一覧・期間で見渡せます。
 - **Inbox** — 新しいシグナルが既存の Work の更新か、新しい Work か、矛盾かを Atra が提案し、あなたが決めます。
-
-### ダウンロード
-
-Atra の配布は、リリース用リポジトリで行っています: **[Atra-Works/Atra](https://github.com/Atra-Works/Atra)**
-
 
 ## Research
 
